@@ -1,0 +1,50 @@
+.card-author{
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    margin: 15px 0 0;
+    text-transform: uppercase;
+}
+
+.card-read:after{
+
+}
+
+.card-tag{
+    float:right;
+    margin: 5px 0 0;
+    border: 1px solid #aaa;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.card-tag:hover{
+    background: #aaa;
+    color: black;
+}
+
+.btn-group_item:hover,
+.btn-group_item:focus{
+    color: rebeccapurple;
+    box-shadow: inset 0px -20px 0px -15px rebeccapurple;
+}
+
+.btn-group_item:focus{
+    outline: none;
+}
+
+.btn-group_item::after{
+    content: "";
+    margin-left:0.5rem ;
+    display: inline-block;
+    color: rebeccapurple;
+    position: absolute;
+    transform: translatey(10px);
+    opacity: 0;
+    transition:all 200ms ease-out ;
+}
+
+.btn-group_item--active:after{
+    opacity: 1;
+    transform: translatey(-2px);
+}
