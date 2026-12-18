@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/reactmhkapp/static/css/main.31d6cfe0.css",
+    "main.js": "/reactmhkapp/static/js/main.40cc8ba6.js",
+    "index.html": "/reactmhkapp/index.html",
+    "main.40cc8ba6.js.map": "/reactmhkapp/static/js/main.40cc8ba6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31d6cfe0.css",
+    "static/js/main.40cc8ba6.js"
+  ]
+}
